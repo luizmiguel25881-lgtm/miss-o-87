@@ -1,0 +1,34 @@
+.texto-importante{
+
+    color: red;
+    font-weight: bold;
+}
+
+.botao{
+    background-color: aqua;
+    color: rgb(55, 0, 255);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.grande{
+    font-size:  25px; 
+    padding: 15px 30px ;
+    background-color: aqua;
+
+}
+
+.grande:houver{
+
+    background-color: blue;
+}
+
+.pequeno{
+    font-size: 12px;
+    padding: 5px 10px;
+    background-color: red;
+}
+
+.pequeno:houver{
+    background-color: brown;
+}
